@@ -20,6 +20,7 @@ int main()
   DesResetColor());
   // Do some test inputs :-[]
   DesRawInput();
+  // Freeze and Clear screen
   DesFreeze(3000);
   DesClearScreen();
 
