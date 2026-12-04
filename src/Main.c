@@ -1,5 +1,5 @@
 /*
- Destination Engine - Terminal V0.1
+ Destination Engine - Terminal V0.2
 */
 
 
@@ -11,7 +11,10 @@
 // Main function
 int main()
 {
-  printf("The Quick Fox Jumped Over The Lazy Dog\n1234567890\n!@#$%^&*()_-=~`+/?<>{}[]");
+  // Do some ABC type of exmaple
+  printf("The Quick Fox Jumped Over The Lazy Dog\n1234567890\n!@#$%^&*()_-=~`+/?<>{}[]\nAwaiting Input...\n");
+  // Do some test inputs :-[]
+  DesRawInput();
   DesFreeze(3000);
   DesClearScreen();
 
