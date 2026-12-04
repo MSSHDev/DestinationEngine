@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.1
+/* Destination Engine - Terminal V0.3
    Main System Header */
 
 /* No #pragma once cuz we're using C 
@@ -17,11 +17,16 @@
     #include <termios.h>
 #endif
 
+#include "DesTDef.h"
+
 // Clear Screen (simplest function)
 void DesClearScreen(void);
 // Freeze Function
 void DesFreeze(int FreezeDur);
 // Do Raw Input
-int DesRawInput();
+int DesRawInput(void);
+// Do some COLORIN stuff (ANSI codes) ;)
+const char* DesSetColor(Color OutCol);
+const char* DesResetColor(void);
 
 #endif /* DES_SYS */
