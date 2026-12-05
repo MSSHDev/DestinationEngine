@@ -27,6 +27,7 @@ void DesFreeze(int FreezeDur);
 int DesRawInput(void);
 // Do some COLORIN stuff (ANSI codes) ;)
 const char* DesSetColor(Color OutCol);
+const char* DesSetBackgroundColor(Color OutCol);
 const char* DesResetColor(void);
 
 #endif /* DES_SYS */

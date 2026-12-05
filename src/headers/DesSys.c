@@ -71,6 +71,23 @@ const char* DesSetColor(Color OutCol)
 
   return Current;
 }
+const char* DesSetBackgroundColor(Color OutCol)
+{
+  static char Buffers[16][32];
+  static unsigned int BufferIndex = 0;
+
+  char *Current = Buffers[BufferIndex];
+
+  BufferIndex = (BufferIndex + 1) % 16;
+
+  snprintf(Current, 32,
+           "\033[48;2;%d;%d;%dm",
+           OutCol.r,
+           OutCol.g,
+           OutCol.b);
+
+  return Current;
+}
 const char* DesResetColor(void)
 {
   return "\033[0m";
