@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.35
+/* Destination Engine - Terminal V0.38
    Main System Header */
 
 /* No #pragma once cuz we're using C 
@@ -18,6 +18,7 @@
 #endif
 
 #include "DesTDef.h"
+#include "DesConst.h"
 
 // Clear Screen (simplest function)
 void DesClearScreen(void);
@@ -28,6 +29,8 @@ int DesRawInput(void);
 // Do some COLORIN stuff (ANSI codes) ;)
 const char* DesSetColor(Color OutCol);
 const char* DesSetBackgroundColor(Color OutCol);
-const char* DesResetColor(void);
+const char* DesReset(void);
+// Do some TEXT STYLE stuff! (ANSI codes) (agan) ;-;
+const char* DesSetTextMode(TextMode TMode);
 
 #endif /* DES_SYS */

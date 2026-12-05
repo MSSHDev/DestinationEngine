@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.35
+/* Destination Engine - Terminal V0.38
    Destination System C Declaration */
 
 // Include some badboy's Headers :o
@@ -16,6 +16,7 @@
 
 #include "DesSys.h"
 #include "DesTDef.h"
+#include "DesConst.h"
 
 // Clear Screen (implementation)
 void DesClearScreen(void)
@@ -88,7 +89,33 @@ const char* DesSetBackgroundColor(Color OutCol)
 
   return Current;
 }
-const char* DesResetColor(void)
+const char* DesReset(void)
 {
   return "\033[0m";
+}
+// Do some TEXT STYLE stuff! (implementation)
+const char* DesSetTextMode(TextMode TMode)
+{
+  switch (TMode.Mode)
+  {
+    case TMODE_BOLD:
+      return "\033[1m";
+      break;
+    case TMODE_DIM:
+      return "\033[2m";
+      break;
+    case TMODE_ITAL:
+      return "\033[3m";
+      break;
+    case TMODE_UNDRLN:
+      return "\033[4m";
+      break;
+    case TMODE_BLNK:
+      return "\033[5m";
+      break;
+
+    default:
+      return "Bro, this is the WRONG code!";
+      break;
+  }
 }
