@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.38
+/* Destination Engine - Terminal V0.4
    Destination Typedefs */
 
 #ifndef DES_TDEFS
@@ -19,5 +19,12 @@ typedef struct
 {
   int Mode;
 } TextMode;
+
+// Position typedef (for position, ofc :\)
+typedef struct
+{
+  int x;
+  int y;
+} Position;
 
 #endif /* DES_TDEFS */
