@@ -1,11 +1,13 @@
 /*
- Destination Engine - Terminal V0.52
+ Destination Engine - Terminal V0.55
 */
 
 
 // Include really important stuff :D
 #include <stdio.h>
 #include <stdlib.h>
+
+// Include the CUSTOM header that included OTHER cust'm headers
 #include "headers/DesSys.h"
 
 // Main function
@@ -32,6 +34,9 @@ int main(void)
   printf("\nHello, Mr. %s!", Name);
   // Make a text float around the terminal
   DesDrawChar((Position){10,20}, '@');
+  // Make a simple Vertical and Horizontal line
+  DesVLine((Position){15, 20}, 5, '@');
+  DesHLine((Position){18, 21}, 4, '*');
   // Freeze and Clear screen
   DesFreeze(3000);
   DesClearScreen();
