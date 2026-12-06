@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.52
+/* Destination Engine - Terminal V0.55
    Destination System C Declaration */
 
 // Include some badboy's Headers :o
@@ -14,7 +14,7 @@
     #include <termios.h>
 #endif
 
-
+// Include sum CUSTOM headers!
 #include "DesSys.h"
 #include "DesTDef.h"
 #include "DesConst.h"
@@ -153,9 +153,22 @@ void DesDrawText(Position TextPos, char Text[])
   printf("%s", Text);
   fflush(stdout);
 }
+// Making (Vertical 'n Horizontal) Lines 'n stuff (implementation)
+void DesVLine(Position LinePos, int Height, char Char)
+{
+  for (int i = 0; i < Height; i++)
+    DesDrawChar((Position){LinePos.x, LinePos.y + i}, Char);
+}
+void DesHLine(Position LinePos, int Width, char Char)
+{
+  for (int i = 0; i < Width; i++)
+    DesDrawChar((Position){LinePos.x + i, LinePos.y}, Char);
+}
 // Intro for Destination Engine (implementation)
 void DesIntro(void)
 {
+  DesClearScreen();
+
   FILE *File = fopen("../assets/DesIntro.txt", "r");
   if (File == NULL)
   {
