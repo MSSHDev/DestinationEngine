@@ -11,6 +11,8 @@
 // Main function
 int main(void)
 {
+  char Name[256];
+
   DesIntro();
 
   // Do some ABC type of exmaple (now added color support)
@@ -25,8 +27,11 @@ int main(void)
   DesReset());
   // Do some test inputs :-[]
   DesRawInput();
+  printf("\nEnter your name: ");
+  DesReadInput(Name, sizeof(Name));
+  printf("\nHello, Mr. %s!", Name);
   // Make a text float around the terminal
-  DesDrawChar((Position){5,12}, '@');
+  DesDrawChar((Position){10,20}, '@');
   // Freeze and Clear screen
   DesFreeze(3000);
   DesClearScreen();
