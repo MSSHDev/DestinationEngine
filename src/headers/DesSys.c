@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.38
+/* Destination Engine - Terminal V0.4
    Destination System C Declaration */
 
 // Include some badboy's Headers :o
@@ -118,4 +118,21 @@ const char* DesSetTextMode(TextMode TMode)
       return "Bro, this is the WRONG code!";
       break;
   }
+}
+
+void DesSetCursorPosition(Position CurPos)
+{
+  printf("\033[%d;%dH", CurPos.y, CurPos.x);
+}
+void DesDrawChar(Position CharPos, char Char)
+{
+  DesSetCursorPosition(CharPos);
+  putchar(Char);
+  fflush(stdout);
+}
+void DesDrawText(Position TextPos, char Text[])
+{
+  DesSetCursorPosition(TextPos);
+  printf("%s", Text);
+  fflush(stdout);
 }

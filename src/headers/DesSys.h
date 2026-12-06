@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.38
+/* Destination Engine - Terminal V0.4
    Main System Header */
 
 /* No #pragma once cuz we're using C 
@@ -32,5 +32,9 @@ const char* DesSetBackgroundColor(Color OutCol);
 const char* DesReset(void);
 // Do some TEXT STYLE stuff! (ANSI codes) (agan) ;-;
 const char* DesSetTextMode(TextMode TMode);
+// Text Positionin' stuff :P
+void DesSetCursorPosition(Position CurPos);
+void DesDrawChar(Position CharPos, char Char);
+void DesDrawText(Position TextPos, char* Text);
 
 #endif /* DES_SYS */
