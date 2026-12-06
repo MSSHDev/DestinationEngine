@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.38
+/* Destination Engine - Terminal V0.4
    Destination Engine Constants */
 
 // Include other bad boys :'-[] (when will it EENNNDD?!?!)

@@ -1,8 +1,9 @@
-/* Destination Engine - Terminal V0.4
+/* Destination Engine - Terminal V0.45
    Destination System C Declaration */
 
 // Include some badboy's Headers :o
 #include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 
 #ifdef _WIN32
@@ -136,3 +137,22 @@ void DesDrawText(Position TextPos, char Text[])
   printf("%s", Text);
   fflush(stdout);
 }
+// Intro for Destination Engine (implementation)
+void DesIntro(void)
+{
+  FILE *File = fopen("../assets/DesIntro.txt", "r");
+  if (File == NULL)
+  {
+    printf("Couldn't load DesIntro.txt!");
+    return;
+  }
+
+  char Buffer[256];
+
+  while (fgets(Buffer, sizeof(Buffer), File) != NULL)
+    printf("%s", Buffer);
+  DesFreeze(2000);
+
+  fclose(File);
+}
+

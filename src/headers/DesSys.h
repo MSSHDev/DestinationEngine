@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.4
+/* Destination Engine - Terminal V0.45
    Main System Header */
 
 /* No #pragma once cuz we're using C 
@@ -36,5 +36,7 @@ const char* DesSetTextMode(TextMode TMode);
 void DesSetCursorPosition(Position CurPos);
 void DesDrawChar(Position CharPos, char Char);
 void DesDrawText(Position TextPos, char* Text);
+// Intro for Destination Engine (for copyright purposes :[])
+void DesIntro(void);
 
 #endif /* DES_SYS */
