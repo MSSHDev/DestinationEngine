@@ -1,5 +1,5 @@
 /*
- Destination Engine - Terminal V0.4
+ Destination Engine - Terminal V0.45
 */
 
 
@@ -9,8 +9,10 @@
 #include "headers/DesSys.h"
 
 // Main function
-int main()
+int main(void)
 {
+  DesIntro();
+
   // Do some ABC type of exmaple (now added color support)
   printf("The %s%s%sQuick%s %sBrown %sFox Jumped Over The %sLazy Dog%s\n1234567890\n!@#$%^&*()_-=~`+/?<>{}[]\nAwaiting Input...\n",
   DesSetBackgroundColor((Color){0,255,0}),
