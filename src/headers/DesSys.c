@@ -33,6 +33,17 @@ void DesFreeze(int FreezeDur)
       usleep(FreezeDur*1000);
   #endif
 }
+// Clear newlines from a string (implementation)
+void DesRemoveNewline(char* String)
+{
+  int i = 0;
+  while (String[i] != NULL)
+  {
+    if (String[i] == '\n')
+      String[i] = '\0';
+    i++;
+  }
+}
 // Do sum Raw Input for Destination (implementation)
 int DesRawInput(void)
 {
@@ -54,7 +65,12 @@ int DesRawInput(void)
     return ch;
   #endif
 }
-
+// Do Input that's COOKED (implementation)
+void DesReadInput(char* Input, int InputSize)
+{
+  fgets(Input, InputSize, stdin);
+  DesRemoveNewline(Input);
+}
 // Do some COLORIN stuff (implementation)
 const char* DesSetColor(Color OutCol)
 {

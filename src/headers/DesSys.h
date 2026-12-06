@@ -24,8 +24,12 @@
 void DesClearScreen(void);
 // Freeze Function
 void DesFreeze(int FreezeDur);
+// Clear newlines from a string
+void DesRemoveNewline(char* String);
 // Do Raw Input
 int DesRawInput(void);
+// Do Input that's COOKED (opposite of raw, get it? XD)
+void DesReadInput(char* Input, int InputSize);
 // Do some COLORIN stuff (ANSI codes) ;)
 const char* DesSetColor(Color OutCol);
 const char* DesSetBackgroundColor(Color OutCol);
