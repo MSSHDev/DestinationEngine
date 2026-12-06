@@ -8,4 +8,3 @@ if %errorlevel% neq 0 (
   exit /b 1
 )
 echo "Destination Engine Successfully Compiled :]"
-build/Destination.exe
