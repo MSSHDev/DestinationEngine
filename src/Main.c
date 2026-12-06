@@ -1,5 +1,5 @@
 /*
- Destination Engine - Terminal V0.38
+ Destination Engine - Terminal V0.4
 */
 
 
@@ -23,6 +23,8 @@ int main()
   DesReset());
   // Do some test inputs :-[]
   DesRawInput();
+  // Make a text float around the terminal
+  DesDrawChar((Position){5,12}, '@');
   // Freeze and Clear screen
   DesFreeze(3000);
   DesClearScreen();
