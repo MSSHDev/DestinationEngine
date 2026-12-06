@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.52
+/* Destination Engine - Terminal V0.55
    Destination Typedefs */
 
 #ifndef DES_TDEFS
@@ -26,5 +26,12 @@ typedef struct
   int x;
   int y;
 } Position;
+
+// Width and Height typedef
+typedef struct
+{
+  int Width;
+  int Height;
+} WidthHeight;
 
 #endif /* DES_TDEFS */
