@@ -158,18 +158,20 @@ void DesVLine(Position LinePos, int Height, char Char)
 {
   for (int i = 0; i < Height; i++)
     DesDrawChar((Position){LinePos.x, LinePos.y + i}, Char);
+  fflush(stdout);
 }
 void DesHLine(Position LinePos, int Width, char Char)
 {
   for (int i = 0; i < Width; i++)
     DesDrawChar((Position){LinePos.x + i, LinePos.y}, Char);
+  fflush(stdout);
 }
 // Intro for Destination Engine (implementation)
 void DesIntro(void)
 {
   DesClearScreen();
 
-  FILE *File = fopen("../assets/DesIntro.txt", "r");
+  FILE *File = fopen("assets/DesIntro.txt", "r");
   if (File == NULL)
   {
     printf("Couldn't load DesIntro.txt!");
