@@ -1,7 +1,5 @@
-/* Destination Engine - Terminal V0.52
+/* Destination Engine - Terminal V0.55
    Destination Engine Constants */
-
-// Include other bad boys :'-[] (when will it EENNNDD?!?!)
 
 #ifndef DES_CONST
 #define DES_CONST
