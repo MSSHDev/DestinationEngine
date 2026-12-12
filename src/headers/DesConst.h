@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.55
+/* Destination Engine - Terminal V0.58
    Destination Engine Constants */
 
 #ifndef DES_CONST
