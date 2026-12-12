@@ -186,7 +186,7 @@ void DesIntro(void)
 {
   DesClearScreen();
 
-  FILE *File = fopen("assets/DesIntro.txt", "r");
+  FILE *File = fopen("../assets/DesIntro.txt", "r");
   if (File == NULL)
   {
     printf("Couldn't load DesIntro.txt!");
