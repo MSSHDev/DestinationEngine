@@ -1,6 +1,5 @@
-/*
- Destination Engine - Terminal V0.55
-*/
+/* Destination Engine - Terminal V0.58
+   Destination Examples */
 
 
 // Include really important stuff :D
@@ -37,6 +36,8 @@ int main(void)
   // Make a simple Vertical and Horizontal line
   DesVLine((Position){15, 20}, 5, '@');
   DesHLine((Position){18, 21}, 4, '*');
+  // Add a simple Rectangle
+  DesDrawRect((Position){16, 17}, (WidthHeight){3, 2}, '#');
   // Freeze and Clear screen
   DesFreeze(3000);
   DesClearScreen();
