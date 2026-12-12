@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.55
+/* Destination Engine - Terminal V0.58
    Main System Header */
 
 /* No #pragma once cuz we're using C 
@@ -44,6 +44,8 @@ void DesDrawText(Position TextPos, char* Text);
 // Making (Vertical 'n Horizontal) Lines 'n stuff o=o
 void DesVLine(Position LinePos, int Height, char Char);
 void DesHLine(Position LinePos, int Width, char Char);
+// Draw a Rectangle
+void DesDrawRect(Position RectPos, WidthHeight WnH, char Char);
 // Intro for Destination Engine (for copyright purposes :[])
 void DesIntro(void);
 

@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.55
+/* Destination Engine - Terminal V0.58
    Destination System C Declaration */
 
 // Include some badboy's Headers :o
@@ -164,6 +164,21 @@ void DesHLine(Position LinePos, int Width, char Char)
 {
   for (int i = 0; i < Width; i++)
     DesDrawChar((Position){LinePos.x + i, LinePos.y}, Char);
+  fflush(stdout);
+}
+// Draw a Rectangle (implementation)
+void DesDrawRect(Position LinePos, WidthHeight WnH, char Char)
+{
+  for (int i = 0; i < WnH.Height; i++)
+  {
+    Position CurrentRow = {LinePos.x, LinePos.y + i};
+    DesSetCursorPosition(CurrentRow);
+
+    for (int j = 0; j < WnH.Width; j++)
+    {
+      putchar(Char);
+    }
+  }
   fflush(stdout);
 }
 // Intro for Destination Engine (implementation)
