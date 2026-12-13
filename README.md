@@ -15,3 +15,6 @@ If the build files are failing, here are some solutions:
 - This is a classic error. Especially the ones that ***don't*** have GCC. Make sure GCC is installed and in your environment variables.
 2. Errors
 - This is *you* problem and **you** changed the code of *Destination Engine*; Otherwise, this is probably a **me** problem that i didn't test.
+3. Couldn't find "DesIntro.txt"!
+- You should place the executable in a folder being a sibling of the "assets"
+  folder for it to work
