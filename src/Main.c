@@ -38,6 +38,7 @@ int main(void)
   DesHLine((Position){18, 21}, 4, '*');
   // Add a simple Rectangle
   DesDrawRect((Position){16, 17}, (WidthHeight){3, 2}, '#');
+  DesDrawRectCol((Position){19, 17}, (WidthHeight){3, 2}, (Color){255,0,0}, '$')
   // Freeze and Clear screen
   DesFreeze(3000);
   DesClearScreen();
