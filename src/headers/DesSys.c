@@ -181,6 +181,26 @@ void DesDrawRect(Position LinePos, WidthHeight WnH, char Char)
   }
   fflush(stdout);
 }
+// Draw a Rectangle, BUT WITH COLORS! (implementation)
+void DesDrawRectCol(Position LinePos, WidthHeight WnH, Color RectCol, char Char)
+{
+  DesSetColor(RectCol);
+
+  for (int i = 0; i < WnH.Height; i++)
+  {
+    Position CurrentRow = {LinePos.x, LinePos.y + i};
+    DesSetCursorPosition(CurrentRow);
+
+    for (int j = 0; j < WnH.Width; j++)
+    {
+      putchar(Char);
+    }
+  }
+
+  DesResetColor();
+
+  fflush(stdout);
+}
 // Intro for Destination Engine (implementation)
 void DesIntro(void)
 {

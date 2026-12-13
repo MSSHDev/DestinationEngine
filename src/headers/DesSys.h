@@ -46,6 +46,8 @@ void DesVLine(Position LinePos, int Height, char Char);
 void DesHLine(Position LinePos, int Width, char Char);
 // Draw a Rectangle
 void DesDrawRect(Position RectPos, WidthHeight WnH, char Char);
+// Draw a Rectangle, BUT WITH COLORS!
+void DesDrawRectCol(Position RectPos, WidthHeight WnH, Color RectCol, char Char);
 // Intro for Destination Engine (for copyright purposes :[])
 void DesIntro(void);
 
