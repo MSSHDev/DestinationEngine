@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.587
+/* Destination Engine - Terminal V0.588
    Destination Typedefs */
 
 #ifndef DES_TDEFS
