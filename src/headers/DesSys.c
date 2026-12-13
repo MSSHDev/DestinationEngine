@@ -1,4 +1,4 @@
-/* Destination Engine - Terminal V0.58
+/* Destination Engine - Terminal V0.587
    Destination System C Declaration */
 
 // Include some badboy's Headers :o
