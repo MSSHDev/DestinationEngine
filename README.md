@@ -1,3 +1,5 @@
+![Engine Icon](assets/screenshot-destiny-intro.jpg?raw=true)
+
 # Destination Engine
 
 *Destination Engine* **(or Destiny Engine for short)** is a simple engine that
