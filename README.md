@@ -8,3 +8,10 @@ It'll start out to be a *Terminal* project, and later advance more and more.
 1. Open the folder that contains the source code of this repository
 2. Run a file named `build.sh` (or `build.cmd`, depending on your OS).
 3. Enjoy the engine!
+
+## Troubleshooting
+If the build files are failing, here are some solutions:
+1. "gcc" is an invalid command or...
+- This is a classic error. Especially the ones that ***don't*** have GCC. Make sure GCC is installed and in your environment variables.
+2. Errors
+- This is *you* problem and **you** changed the code of *Destination Engine*; Otherwise, this is probably a **me** problem that i didn't test.
