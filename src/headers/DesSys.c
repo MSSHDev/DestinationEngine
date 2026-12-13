@@ -184,7 +184,7 @@ void DesDrawRect(Position LinePos, WidthHeight WnH, char Char)
 // Draw a Rectangle, BUT WITH COLORS! (implementation)
 void DesDrawRectCol(Position LinePos, WidthHeight WnH, Color RectCol, char Char)
 {
-  DesSetColor(RectCol);
+  printf("%s", DesSetColor(RectCol));
 
   for (int i = 0; i < WnH.Height; i++)
   {
@@ -197,7 +197,7 @@ void DesDrawRectCol(Position LinePos, WidthHeight WnH, Color RectCol, char Char)
     }
   }
 
-  DesResetColor();
+  printf("%s", DesReset());
 
   fflush(stdout);
 }
