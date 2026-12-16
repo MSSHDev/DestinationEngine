@@ -1,4 +1,4 @@
-![Engine Icon](assets/DesIcon.png?raw=true)
+![Engine Icon](assets/DestIcon.png?raw=true)
 
 # Destination Engine
 
