@@ -1,21 +1,17 @@
-MIT License
+MGL
 
-Copyright (c) 2026 MSSH Dev
+Copyright MSSHDev 2026 (c)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+MGL (M's General License) is a very simple and fair license that has these very simple rules:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. Users using this engine must run the DesIntro() function at the beginning of their program/video game to credit the creator. If there was a mistake, for example, forgetting to put that function, you can contact me at msshdev@proton.me so i'm aware of the situation; And please fix the issue as soon as reasonably possible.
+
+If there were problems with DesIntro.txt not loading, read the 3rd troubleshooting solution on the README.md file.
+
+2. Users modifying the code need to explain what changes were made to the engine's code. Only explaining the changes without showing the code is enough. It wouldn't confuse other developers interested to know what changes were made.
+3. Sexual content is not allowed in games using this engine, no matter what. Romance is different, and it depends on the genre. For example, If the genre focuses on romantic moments, it's allowed, as long as they don't have sexual content.
+
+
+
+THESE RULES MUST BE FOLLOWED.
