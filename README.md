@@ -1,4 +1,4 @@
-![Engine Icon](assets/screenshot-destiny-intro.jpg?raw=true)
+![Engine Icon](assets/DesIcon.png?raw=true)
 
 # Destination Engine
 
