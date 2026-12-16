@@ -37,7 +37,7 @@ void DesFreeze(int FreezeDur)
 void DesRemoveNewline(char* String)
 {
   int i = 0;
-  while (String[i] != NULL)
+  while (String[i] != '\0')
   {
     if (String[i] == '\n')
       String[i] = '\0';
