@@ -11,8 +11,8 @@ fi
 gcc src/*.c src/headers/*.c -o build/Destiny
 
 # Check if the compile failed or not #
-if [ $? -ne 0 ]; then
+if [ "$status" -ne 0 ]; then
   echo "Destination Engine Successfully failed to compile :["
-  exit $?
+  exit "$status"
 fi
 echo "Destination Engine Successfully compiled :]"
