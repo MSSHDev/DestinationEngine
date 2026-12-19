@@ -7,7 +7,7 @@ mkdir -p build
 
 # Build the project #
 gcc src/*.c src/headers/*.c -o build/Destiny
-status=$0
+status=$?
 
 # Check if the compile failed or not #
 if [ "$status" -ne 0 ]; then
